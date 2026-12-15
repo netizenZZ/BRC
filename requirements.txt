@@ -1,0 +1,10 @@
+# A CUDA GPU and the CUDA toolkit (nvcc) are needed: two counting kernels are compiled with
+# torch.utils.cpp_extension.load_inline on first import (brc/_build), and two are Triton kernels.
+# Tested with Python 3.12, PyTorch 2.8.0 (CUDA 12.8), Triton 3.4.0, on a single NVIDIA GPU.
+torch>=2.4
+triton>=3.0
+numpy
+scipy
+opencv-python   # ES-UAV metrics (connected components)
+pandas          # scripts/esuav_convert.py
+pyyaml          # official EV-UAV evaluator
